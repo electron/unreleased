@@ -1,7 +1,7 @@
 # Node 22 + Yarn 4 service for ionic, based on electron/ionic-kit's
 # templates/Dockerfile.node. Plain JavaScript with no build step, so there is
 # a single stage that installs production deps and copies the runtime files.
-FROM node:22-alpine
+FROM node:22.24.0-alpine
 WORKDIR /app
 # tini: see ENTRYPOINT.
 RUN apk add --no-cache tini \
